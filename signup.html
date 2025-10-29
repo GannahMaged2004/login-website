@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/all.min.css" />
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body style="background-color: #24353f">
+  <div class="container">
+    <div class="homepage">
+      <h1>Smart Login System</h1>
+      <input id="name" type="text" placeholder="Enter your name" />
+      <input id="email" type="email" placeholder="Enter your email" />
+      <input id="password" type="password" placeholder="Enter your password" />
+      <div id="incorrect"></div>
+      <button class="signup-btn" onclick="signup()">Sign Up</button>
+      <p class="signup-text">
+        You have an account? <a href="index.html">Sign In</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="js/signup.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
